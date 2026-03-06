@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3ece3;
+  --foreground: #201a16;
+  --panel: rgba(255, 251, 245, 0.88);
+  --panel-strong: #fff8ef;
+  --border: rgba(42, 30, 19, 0.12);
+  --muted: #655a4f;
+  --accent: #17624b;
+  --accent-strong: #0d4b39;
+  --accent-warm: #bc6838;
+  --shadow: 0 24px 80px rgba(72, 52, 35, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-warm: var(--accent-warm);
+  --font-sans: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo",
+    "Noto Sans KR", system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", "SF Mono", Consolas, "Liberation Mono",
+    Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.75), transparent 32%),
+    radial-gradient(circle at 85% 20%, rgba(188, 104, 56, 0.16), transparent 22%),
+    linear-gradient(180deg, rgba(255, 248, 239, 0.82), rgba(243, 236, 227, 0.96));
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(23, 98, 75, 0.16);
+}
+
+.grain-panel {
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.grain-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.25), transparent 40%),
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.2), transparent 14%);
+  pointer-events: none;
+}
+
+.dotted-rule {
+  border-top: 1px dashed rgba(42, 30, 19, 0.16);
+}

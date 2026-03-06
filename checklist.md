@@ -23,32 +23,32 @@ This checklist breaks implementation into small, testable steps so the project s
 ## Phase 0: Project Initialization
 
 ### Step 0.1 Create the app skeleton
-- [ ] Initialize Next.js App Router project with TypeScript.
-- [ ] Add basic project scripts for dev, build, lint, test, test:e2e.
-- [ ] Add `.env.example`.
-- [ ] Add base README with setup notes.
+- [x] Initialize Next.js App Router project with TypeScript.
+- [x] Add basic project scripts for dev, build, lint, test, test:e2e.
+- [x] Add `.env.example`.
+- [x] Add base README with setup notes.
 Tests:
-- [ ] `pnpm lint` runs successfully.
-- [ ] `pnpm test` runs with an initial smoke test.
-- [ ] `pnpm build` succeeds.
+- [x] `pnpm lint` runs successfully.
+- [x] `pnpm test` runs with an initial smoke test.
+- [x] `pnpm build` succeeds.
 
 ### Step 0.2 Install and configure test infrastructure
-- [ ] Configure Vitest.
-- [ ] Configure React Testing Library.
-- [ ] Configure Playwright.
-- [ ] Add a sample unit test and a sample E2E test.
+- [x] Configure Vitest.
+- [x] Configure React Testing Library.
+- [x] Configure Playwright.
+- [x] Add a sample unit test and a sample E2E test.
 Tests:
-- [ ] Unit smoke test passes.
-- [ ] Component smoke test passes.
-- [ ] E2E smoke test opens the home page successfully.
+- [x] Unit smoke test passes.
+- [x] Component smoke test passes.
+- [x] E2E smoke test opens the home page successfully.
 
 ### Step 0.3 Establish app layout and shared utilities
-- [ ] Create base layout, route groups, and shared UI primitives.
-- [ ] Add environment validation.
-- [ ] Add logging utility and error boundary strategy.
+- [x] Create base layout, route groups, and shared UI primitives.
+- [x] Add environment validation.
+- [x] Add logging utility and error boundary strategy.
 Tests:
-- [ ] Shared layout renders in a component test.
-- [ ] Environment validation fails clearly for missing required variables.
+- [x] Shared layout renders in a component test.
+- [x] Environment validation fails clearly for missing required variables.
 
 ## Phase 1: Supabase Foundation
 

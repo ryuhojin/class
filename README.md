@@ -11,11 +11,13 @@ GitHub 연동 기반 스터디 플랫폼 초기 설계 저장소입니다.
 - 스터디 멤버들은 글, 진행 중 프로젝트, 오늘의 커밋 활동을 함께 볼 수 있습니다.
 
 ## 현재 상태
-현재 저장소는 구현 전 단계의 기준 문서를 담고 있습니다.
+현재 저장소는 구현을 시작할 수 있는 최소 기반을 포함합니다.
 
 - 방향 고정 문서: [AGENTS.md](./AGENTS.md)
 - 개발 체크리스트: [checklist.md](./checklist.md)
 - 설계 설명 문서: [docs/architecture.md](./docs/architecture.md)
+- Next.js App Router 기반 초기 앱
+- Vitest / React Testing Library / Playwright 기반 테스트 스캐폴딩
 
 ## MVP 범위
 - GitHub 로그인
@@ -58,8 +60,24 @@ GitHub 연동 기반 스터디 플랫폼 초기 설계 저장소입니다.
 1. `checklist.md`의 `Phase 0`부터 순서대로 진행합니다.
 2. Supabase 프로젝트를 생성합니다.
 3. GitHub App을 생성하고 public repo 읽기/웹훅 설정을 준비합니다.
-4. Next.js 프로젝트를 초기화합니다.
-5. 테스트 환경을 먼저 붙인 뒤 기능 개발을 시작합니다.
+4. `.env.example`를 참고해 환경변수를 채웁니다.
+5. 테스트 환경을 먼저 확인한 뒤 기능 개발을 시작합니다.
+
+## 로컬 실행
+```bash
+pnpm install
+pnpm dev
+```
+
+브라우저에서 `http://localhost:3000`을 열면 초기 랜딩 페이지를 확인할 수 있습니다.
+
+## 테스트 명령어
+```bash
+pnpm lint
+pnpm test
+pnpm build
+pnpm test:e2e
+```
 
 ## 초기 구현 우선순위
 1. 프로젝트 스캐폴딩
