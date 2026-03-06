@@ -53,13 +53,13 @@ Tests:
 ## Phase 1: Supabase Foundation
 
 ### Step 1.1 Connect Supabase Auth
-- [ ] Configure Supabase client for browser and server usage.
-- [ ] Add GitHub sign-in.
-- [ ] Add authenticated session handling in Next.js.
+- [x] Configure Supabase client for browser and server usage.
+- [x] Add GitHub sign-in.
+- [x] Add authenticated session handling in Next.js.
 Tests:
-- [ ] Auth helper unit tests pass.
-- [ ] Protected route integration test redirects anonymous users.
-- [ ] E2E test verifies sign-in UI path up to provider redirect boundary or mocked callback.
+- [x] Auth helper unit tests pass.
+- [x] Protected route integration test redirects anonymous users.
+- [x] E2E test verifies sign-in UI path up to provider redirect boundary or mocked callback.
 
 ### Step 1.2 Create base schema
 - [ ] Add migrations for `profiles`, `studies`, and `study_members`.

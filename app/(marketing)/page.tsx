@@ -42,15 +42,15 @@ export default function MarketingHomePage() {
             <div className="flex flex-wrap gap-3">
               <a
                 className="rounded-full bg-[color:var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
-                href="#overview"
+                href="/login"
               >
-                MVP 구조 보기
+                GitHub 로그인 준비
               </a>
               <a
                 className="rounded-full border border-[color:var(--border)] bg-white/60 px-5 py-3 text-sm font-semibold text-[color:var(--foreground)]"
-                href="#next-steps"
+                href="#overview"
               >
-                다음 단계 확인
+                MVP 구조 보기
               </a>
             </div>
           </div>
